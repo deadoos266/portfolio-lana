@@ -1617,6 +1617,17 @@
     "bot_reason": null
   },
   {
+    "id": "302a1840-73d1-4d48-9196-7e65c30e2654",
+    "created_at": "2026-12-05T11:19:35.527481+00:00",
+    "path": "/",
+    "referrer": null,
+    "device_type": "desktop",
+    "browser": "Chrome Headless",
+    "os": "Linux",
+    "is_bot": true,
+    "bot_reason": "signature robot"
+  },
+  {
     "id": "30c3f8af-3aa5-473c-8592-b5151a242aff",
     "created_at": "2026-07-09T19:37:14.647974+00:00",
     "path": "/parcours/critiques",
@@ -2460,6 +2471,17 @@
     "device_type": "desktop",
     "browser": "Chrome Headless",
     "os": "Linux",
+    "is_bot": true,
+    "bot_reason": "signature robot"
+  },
+  {
+    "id": "473c0798-0e06-46b9-aa8e-207ea6bd5864",
+    "created_at": "2026-12-05T21:15:51.857784+00:00",
+    "path": "/",
+    "referrer": null,
+    "device_type": "desktop",
+    "browser": null,
+    "os": null,
     "is_bot": true,
     "bot_reason": "signature robot"
   },
@@ -5588,6 +5610,17 @@
     "bot_reason": null
   },
   {
+    "id": "a3f47148-7dc1-444f-9931-b5a41bc97494",
+    "created_at": "2026-12-05T21:15:45.413276+00:00",
+    "path": "/",
+    "referrer": null,
+    "device_type": "desktop",
+    "browser": null,
+    "os": null,
+    "is_bot": true,
+    "bot_reason": "signature robot"
+  },
+  {
     "id": "a588d228-9499-414c-9946-ad3f291e8cee",
     "created_at": "2026-09-15T15:58:46.870834+00:00",
     "path": "/",
@@ -7819,6 +7852,17 @@
     "os": "Windows",
     "is_bot": false,
     "bot_reason": null
+  },
+  {
+    "id": "e32e4398-9a94-4b52-8387-b751ef423bcc",
+    "created_at": "2026-12-05T11:19:35.699351+00:00",
+    "path": "/",
+    "referrer": null,
+    "device_type": "desktop",
+    "browser": "Chrome Headless",
+    "os": "Linux",
+    "is_bot": true,
+    "bot_reason": "signature robot"
   },
   {
     "id": "e33fbd00-b473-445f-b7f5-a21f55d38c05",
