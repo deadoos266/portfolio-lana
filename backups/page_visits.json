@@ -1738,6 +1738,17 @@
     "bot_reason": null
   },
   {
+    "id": "32be6e98-ef80-41f2-b9ae-e7d619811065",
+    "created_at": "2026-12-06T11:08:39.859829+00:00",
+    "path": "/",
+    "referrer": null,
+    "device_type": "desktop",
+    "browser": "Chrome Headless",
+    "os": "Linux",
+    "is_bot": true,
+    "bot_reason": "signature robot"
+  },
+  {
     "id": "33377fa1-739d-4e22-85c9-677ab70e73e4",
     "created_at": "2026-07-09T15:05:47.181908+00:00",
     "path": "/parcours/stage-mouvement",
@@ -3562,6 +3573,17 @@
     "os": "Windows",
     "is_bot": false,
     "bot_reason": null
+  },
+  {
+    "id": "62736bae-f2d2-4079-9b6f-f509e787bbbb",
+    "created_at": "2026-12-06T11:08:40.139039+00:00",
+    "path": "/",
+    "referrer": null,
+    "device_type": "desktop",
+    "browser": "Chrome Headless",
+    "os": "Linux",
+    "is_bot": true,
+    "bot_reason": "signature robot"
   },
   {
     "id": "633f4722-7df8-4f56-897d-424c96ee0fcf",
