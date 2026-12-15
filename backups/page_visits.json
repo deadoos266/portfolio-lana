@@ -187,6 +187,17 @@
     "bot_reason": null
   },
   {
+    "id": "035aa60a-72a8-4063-91bd-d6585578b4b3",
+    "created_at": "2026-12-14T18:10:24.617646+00:00",
+    "path": "/",
+    "referrer": null,
+    "device_type": "desktop",
+    "browser": "Chrome Headless",
+    "os": "Linux",
+    "is_bot": true,
+    "bot_reason": "signature robot"
+  },
+  {
     "id": "0371556f-e250-430f-913d-c9368f3e61f2",
     "created_at": "2026-07-09T19:43:20.068425+00:00",
     "path": "/",
@@ -2649,6 +2660,17 @@
     "os": "Mac OS",
     "is_bot": false,
     "bot_reason": null
+  },
+  {
+    "id": "4b3a7f65-29f0-4f04-b69e-36a295e4a838",
+    "created_at": "2026-12-14T18:10:24.584156+00:00",
+    "path": "/",
+    "referrer": null,
+    "device_type": "desktop",
+    "browser": "Chrome Headless",
+    "os": "Linux",
+    "is_bot": true,
+    "bot_reason": "signature robot"
   },
   {
     "id": "4b434238-d860-4f99-951c-9381ae15f30c",
