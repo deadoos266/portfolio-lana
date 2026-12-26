@@ -1892,6 +1892,17 @@
     "bot_reason": null
   },
   {
+    "id": "358da753-ec67-4b17-a968-e8af7821c315",
+    "created_at": "2026-12-25T09:41:16.985131+00:00",
+    "path": "/",
+    "referrer": null,
+    "device_type": "desktop",
+    "browser": "Chrome Headless",
+    "os": "Linux",
+    "is_bot": true,
+    "bot_reason": "signature robot"
+  },
+  {
     "id": "3595fc3e-31b8-4b5f-8b4f-c50b2413ea40",
     "created_at": "2026-10-30T09:16:08.777099+00:00",
     "path": "/",
@@ -5005,6 +5016,17 @@
     "bot_reason": "signature robot"
   },
   {
+    "id": "8b8aa346-77a8-4ad3-b2ca-c8a185590503",
+    "created_at": "2026-12-25T18:17:10.828359+00:00",
+    "path": "/",
+    "referrer": null,
+    "device_type": "mobile",
+    "browser": "Mobile Safari",
+    "os": "iOS",
+    "is_bot": false,
+    "bot_reason": null
+  },
+  {
     "id": "8b8bc71d-d1f0-4956-97dc-2650722c8bb1",
     "created_at": "2026-07-08T13:34:23.384242+00:00",
     "path": "/parcours/artistique-scolaire",
@@ -6191,6 +6213,17 @@
     "os": "Mac OS",
     "is_bot": false,
     "bot_reason": null
+  },
+  {
+    "id": "ab41893d-d50d-41cc-b541-a65f5d8887c4",
+    "created_at": "2026-12-25T09:41:16.666083+00:00",
+    "path": "/",
+    "referrer": null,
+    "device_type": "desktop",
+    "browser": "Chrome Headless",
+    "os": "Linux",
+    "is_bot": true,
+    "bot_reason": "signature robot"
   },
   {
     "id": "ab84b852-b935-46d9-ab97-6626d33fc0e4",
