@@ -5489,6 +5489,17 @@
     "bot_reason": null
   },
   {
+    "id": "98c41f99-dc0f-46ff-bc1e-c9361e95c65a",
+    "created_at": "2026-12-28T01:47:25.831348+00:00",
+    "path": "/",
+    "referrer": null,
+    "device_type": "desktop",
+    "browser": "Chrome Headless",
+    "os": "Linux",
+    "is_bot": true,
+    "bot_reason": "signature robot"
+  },
+  {
     "id": "99019473-2c1e-4579-8323-3e09837ceef6",
     "created_at": "2026-07-13T22:30:43.37792+00:00",
     "path": "/",
